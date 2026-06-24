@@ -50,15 +50,15 @@ Expensior was built to create a simple, consistent and low-cost internal system 
 
 ### Dashboard
 
-![Dashboard](screenshots/01-dashboard.png)
+![Dashboard](screenshots/expensior_dashboard_02.png)
 
 ### Recurring expenses overview
 
-![Recurring expenses overview](screenshots/02-recurring-expenses.png)
+![Recurring expenses overview](screenshots/expensior_expenses.png)
 
 ### Loan workflow
 
-![Loan workflow](screenshots/03-loan-workflow.png)
+![Loan workflow](screenshots/expensior_loan_edit.png)
 
 ## Architecture Overview
 
